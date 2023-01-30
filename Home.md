@@ -1,4 +1,4 @@
-# TO-DO:
+# TODO
 
 * make resilient against unexpected disconnections
 * finish refactoring of compression code into smaller files
