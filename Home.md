@@ -5,3 +5,4 @@
 * Steamworks: compress all packages and send together
 * PlayFab: compress all packages and send together
 * Steamworks: chunk messages that are too large for Steamworks into smaller messages
+* create better and larger compression dictionary using heavily modded server
